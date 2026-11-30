@@ -8,13 +8,14 @@
 // ------------------------------------------------------------------------------
 
 #include <filesystem>
-#include "plotter.hpp"
+#include "jpacUtils/plotter.hpp"
 #include "amplitudes/kaon.hpp"
 #include "isobars/pseudoscalar.hpp"
 
 void calculate_isobars()
 {
     using namespace iterateKT;
+    using namespace jpacUtils;
     using iterateKT::option;
     
     // -----------------------------------------------------------------------

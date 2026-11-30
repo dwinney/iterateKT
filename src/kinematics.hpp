@@ -20,8 +20,6 @@
 #include "jpacUtils/plotter.hpp"
 #include "jpacUtils/plot2D.hpp" 
 
-using namespace jpacUtils;
-
 namespace iterateKT
 {
     // Forward declare amplitude for the typedef below

@@ -13,9 +13,8 @@
 #include "kinematics.hpp"
 #include "amplitude.hpp"
 #include "utilities.hpp"
-#include "constants.hpp"
 #include "solver.hpp"
-
+#include "jpacUtils/pdg.hpp"
 #include "jpacUtils/plotter.hpp"
 #include "amplitudes/eta.hpp"
 #include "isobars/pseudoscalar.hpp"

@@ -16,10 +16,13 @@
 #include <tuple>
 #include <Math/Interpolator.h>
 
-using namespace jpacUtils;
-
 namespace iterateKT
 {
+    constexpr int N_GAUSS_CAUCHY  = 151;
+    constexpr int N_GAUSS_PSEUDO  = 61;
+    constexpr int N_GAUSS_OMNES   = 61;
+    constexpr int N_GAUSS_ANGULAR = 31;
+
     struct settings
     {
         settings(){};

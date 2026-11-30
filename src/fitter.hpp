@@ -10,7 +10,6 @@
 #ifndef FITTER_HPP
 #define FITTER_HPP
 
-#include "constants.hpp"
 #include "kinematics.hpp"
 #include "amplitude.hpp"
 
@@ -18,8 +17,6 @@
 #include "Math/Factory.h"
 #include "Math/Functor.h"
 #include "TRandom.h"
-
-using namespace jpacUtils;
 
 namespace iterateKT
 {

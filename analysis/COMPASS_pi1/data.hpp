@@ -16,9 +16,10 @@
 #include <fstream>
 #include <sstream>
 #include <tuple>
-#include "constants.hpp"
 #include "kinematics.hpp"
 #include "utilities.hpp"
+#include "jpacUtils/pdg.hpp"
+#include "jpacUtils/math.hpp"
 #include "jpacUtils/data.hpp"
 #include "TRandom.h"
 

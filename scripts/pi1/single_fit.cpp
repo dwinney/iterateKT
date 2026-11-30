@@ -14,8 +14,8 @@
 #include "kinematics.hpp"
 #include "amplitude.hpp"
 #include "utilities.hpp"
-#include "constants.hpp"
 #include "fitter.hpp"
+#include "jpacUtils/pdg.hpp"
 #include "jpacUtils/plotter.hpp"
 #include "TRandom.h"
 

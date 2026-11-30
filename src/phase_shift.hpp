@@ -10,12 +10,9 @@
 #ifndef PHASE_SHIFT_HPP
 #define PHASE_SHIFT_HPP
 
-#include "constants.hpp"
 #include "jpacUtils/data.hpp"
 #include <Math/Interpolator.h>
 #include <tuple>
-
-using namespace jpacUtils;
 
 namespace iterateKT
 {

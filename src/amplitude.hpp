@@ -18,6 +18,7 @@
 #include "basis.hpp"
 #include "isobar.hpp"
 #include "solver.hpp"
+#include "jpacUtils/pdg.hpp"
 #include "jpacUtils/plotter.hpp"
 #include "jpacUtils/plot2D.hpp"
 #include <boost/math/quadrature/gauss_kronrod.hpp>

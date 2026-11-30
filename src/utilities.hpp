@@ -20,7 +20,6 @@
 #include <fstream>
 #include <functional>
 
-#include "constants.hpp"
 #include "jpacUtils/print.hpp"
 #include "jpacUtils/math.hpp"
 
@@ -30,36 +29,6 @@ namespace iterateKT
 {
     using jpacUtils::complex;
     using jpacUtils::to_string;
-
-    // ---------------------------------------------------------------------------
-    // cin's for operating options
-
-    template<typename T>
-    inline void ask_for_value(T & variable, std::string message)
-    {
-        std::cout << message + " ";
-        std::string input = "";
-        std::getline( std::cin, input );
-        if ( !input.empty() )   
-        {
-            std::istringstream stream(input);
-            stream >> variable;
-        };
-    };
-
-    template<typename T>
-    inline void ask_for_value(T & variable, T default_value, std::string message)
-    {
-        std::cout << message + " ";
-        std::string input = "";
-        std::getline( std::cin, input );
-        if ( !input.empty() )   
-        {
-            std::istringstream stream (input);
-            stream >> variable;
-        }
-        else std::cout << default_value << " (default)" << std::endl;
-    };
 
     // ---------------------------------------------------------------------------
     
@@ -79,19 +48,6 @@ namespace iterateKT
 
     // Another directory that comes up often is the data folder
     inline std::string analysis_dir(){ return main_dir() + "/analysis/"; };
-
-    // Same as above but looks for DESKTOP
-    inline std::string desktop()
-    {
-       // Find the correct data file using the top level repo directory
-        std::string top_dir;
-        char const * env = std::getenv("DESKTOP");
-        if ( env == NULL || std::string(env) == "" )
-        {
-            return error("desktop(): Cannot find environment variable DESKTOP!", "");
-        }
-        return std::string(env);  
-    };
 };
 // ---------------------------------------------------------------------------
 

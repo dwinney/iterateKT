@@ -12,9 +12,10 @@
 
 #include "kinematics.hpp"
 #include "utilities.hpp"
-#include "constants.hpp"
+#include "jpacUtils/pdg.hpp"
 #include "jpacUtils/plotter.hpp"
 #include "COMPASS_pi1/data.hpp"
+#include "nlohmann/json.hpp"
 
 void plot_data()
 {

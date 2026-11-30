@@ -15,6 +15,7 @@
 #include "kinematics.hpp"
 #include "amplitude.hpp"
 #include "utilities.hpp"
+#include "jpacUtils/pdg.hpp"
 
 #include "amplitudes/pi1.hpp"
 #include "isobars/pi1.hpp"

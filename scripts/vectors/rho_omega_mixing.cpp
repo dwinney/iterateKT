@@ -15,13 +15,12 @@
 #include "kinematics.hpp"
 #include "amplitude.hpp"
 #include "utilities.hpp"
-#include "constants.hpp"
+#include "jpacUtils/pdg.hpp"
 #include "jpacUtils/timer.hpp"
 #include "jpacUtils/plotter.hpp"
 
 #include "isobars/vector.hpp"
 #include "amplitudes/vector.hpp"
-
 
 void rho_omega_mixing()
 {

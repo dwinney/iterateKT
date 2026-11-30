@@ -14,7 +14,7 @@
 #include "kinematics.hpp"
 #include "amplitude.hpp"
 #include "utilities.hpp"
-#include "constants.hpp"
+#include "jpacUtils/pdg.hpp"
 #include "jpacUtils/plotter.hpp"
 #include "fitter.hpp"
 

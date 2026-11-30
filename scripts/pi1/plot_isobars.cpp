@@ -10,10 +10,10 @@
 
 #include "amplitude.hpp"
 #include "utilities.hpp"
-#include "constants.hpp"
+#include "settings.hpp"
+#include "jpacUtils/pdg.hpp"
 #include "jpacUtils/timer.hpp"
 #include "jpacUtils/plotter.hpp"
-#include "settings.hpp"
 
 #include "amplitudes/pi1.hpp"
 #include "isobars/pi1.hpp"

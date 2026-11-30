@@ -14,11 +14,9 @@
 #include "kinematics.hpp"
 #include "amplitude.hpp"
 #include "utilities.hpp"
-#include "constants.hpp"
-#include "timer.hpp"
-#include "plotter.hpp"
-#include "data_set.hpp"
-
+#include "jpacUtils/timer.hpp"
+#include "jpacUtils/plotter.hpp"
+#include "jpacUtils/data.hpp"
 #include "isobars/pseudoscalar.hpp"
 #include "amplitudes/kaon.hpp"
 #include "kaon_fitter.hpp"
@@ -26,6 +24,7 @@
 void compare()
 {
     using namespace iterateKT;
+    using namespace jpacUtils;
     using iterateKT::complex;
 
     // -----------------------------------------------------------------------

@@ -143,7 +143,7 @@ namespace iterateKT { namespace COMPASS
         out << endl;
         out << std::left << "# "+std::string(6*spacing-2, '-') << std::endl;
         // Table of subtraction pars
-        for (uint i = 0; i <= max - min; i++)
+        for (unsigned int  i = 0; i <= max - min; i++)
         {
             out << std::left << std::setprecision(precision);
             out << std::setw(spacing) << i + min;
